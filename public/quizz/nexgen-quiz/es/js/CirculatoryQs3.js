@@ -1,0 +1,28 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('14~94~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>La arteria arqueada es el número ...~22~27~28~es el número ~');
+quiz[r++] =('56~29~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>¿Qué indica el número 27?~la arteria arqueada~la vena poplítea~el arco venoso dorsal~el número 27 indica ~');
+quiz[r++] =('21~63~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>¿Qué indica el número 19?~la vena femoral~la gran vena safena~la vena ilíaca común~el número 19 indica ~');
+quiz[r++] =('16~13~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte superior del cuerpo" src="pics/internal/Circulatory_System_upper.jpg"></div><div style="clear:left"></div>La vena basílica es el número ...~7~14~6~es el número ~');
+quiz[r++] =('46~93~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>El número 25 apunta a ...~la arteria tibial anterior~la arteria tibial posterior~la arteria poplítea~el número 25 apunta a ~');
+quiz[r++] =('22~13~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte superior del cuerpo" src="pics/internal/Circulatory_System_upper.jpg"></div><div style="clear:left"></div>La arteria radial es el número ...~15~13~16~es el número ~');
+quiz[r++] =('30~92~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>El número 21 apunta a ...~la vena ilíaca común~la vena poplítea~la vena femoral~el número 21 apunta a ~');
+quiz[r++] =('24~62~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>La arteria tibial anterior es el número ...~24~22~27~es el número ~');
+quiz[r++] =('26~34~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte superior del cuerpo" src="pics/internal/Circulatory_System_upper.jpg"></div><div style="clear:left"></div>¿Qué indica el número 15?~la arteria radial~la arteria braquial~la arteria cubital~el número 15 indica ~');
+quiz[r++] =('12~44~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>El número 17 apunta a ...~la vena ilíaca común~la gran vena safena~la vena femoral~el número 17 apunta a ~');
+quiz[r++] =('28~62~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>La arteria ilíaca común está indicada por el número ...~18~20~12~es el número ~');
+quiz[r++] =('33~17~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>La arteria femoral es el número ...~22~20~18~es el número ~');
+quiz[r++] =('44~89~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>La arteria poplítea es el número ...~20~24~22~es el número ~');
+quiz[r++] =('40~68~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>¿Qué es el número 23?~la vena poplítea~la vena femoral~la arteria tibial anterior~el número 23 indica ~');
+quiz[r++] =('9~77~<div style="text-align:center"><img alt="Vista del sistema circulatorio, parte inferior del cuerpo" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div>Las venas tibiales anterior y posterior están indicadas con el número ...~22~26~25~están indicadas con el número ~');
+
+// ratings
+var rating = new Array();
+rating[0] = ('Bueno, la práctica hace la perfección!<br /><br /><a href="circulatoryQs3.html">¡Inténtalo de nuevo</a>!');
+rating[1] = ('¡Ay!<br />Pero no te sientas demasiado desanimado; <a href="circulatoryQs3.html">repita el cuestionario nuevamente</a> y seguramente lo hará mucho mejor esta vez');
+rating[2] = ('Ese fue un buen intento<br /><br /><a href="circulatoryQs3.html">Ahora repita el cuestionario nuevamente</a> y lo harás mucho mejor<br /><br /><a href="circulatoryQs4.html">O haga clic aquí para probar el cuestionario 4</a>');
+rating[3] = ('Eso es un buen puntaje<br /><br />Ahora <a href="circulatoryQs3.html">inténtalo de nuevo</a>, y lo harás aún mejor<br /><br /><a href="circulatoryQs4.html">O haga clic aquí para probar el cuestionario 4</a>');
+rating[4] = ('Ese es un gran puntaje<br /><br />Ahora <a href="circulatoryQs3.html">inténtalo de nuevo</a>, y obtendrás todos los correctos<br /><br /><a href="circulatoryQs4.html">O haga clic aquí para probar el cuestionario 4</a>');
+rating[5] = ('¡Un puntaje perfecto!<br /><br />¿Puede hacer lo mismo con el <a href="circulatoryQs4.html">cuestionario 4</a>?');
+   

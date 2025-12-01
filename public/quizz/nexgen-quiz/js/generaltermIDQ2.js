@@ -1,0 +1,27 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('46~53~<div style="text-align:center"><img alt="The anatomical planes of the human body, image 2" src="pics/general/anatomical_planes_2.jpg"></div><div style="clear:left"></div><br />What does E indicate in the image?~the transverse plane of the feet~the coronal plane of the feet~the median plane of the feet~it indicates ~');
+quiz[r++] =('16~63~<div style="text-align:center"><img alt="The anatomical planes of the human body, image 2" src="pics/general/anatomical_planes_2.jpg"></div><div style="clear:left"></div><br />What is the anatomical name for the sole of the foot?~the dorsum~the plantar surface~the palmar surface~the anatomical name for the sole of the foot is ~');
+quiz[r++] =('32~12~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Which of the following describes the position of point 1 in comparison with point 2?~point 1 is medial~point 1 is lateral~point 1 is anterior~ ~');
+quiz[r++] =('38~67~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Compared to point 3, point 2 is ... ~distal~lateral~proximal~point 3 is ~');
+quiz[r++] =('21~53~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Which surface of the hand is shown by point 3?~the plantar surface~the dorsal surface~the palmar surface~point 3 indicates ~');
+quiz[r++] =('18~27~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Something closer to the head (shown as direction A on the image) is referred to as ... ~anterior~medial~superior~it\'s referred to as ~');
+quiz[r++] =('32~97~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Compared to point 5, point 4 is ...~superior~medial~inferior~it\'s ~');
+quiz[r++] =('32~59~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Compared to point 4, point 5 is ...~proximal~anterior~distal~it\'s ~');
+quiz[r++] =('21~18~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />A sagittal plane runs parallel to ... ~the transverse plane~the median plane~the coronal plane~it runs parallel to ~');
+quiz[r++] =('35~98~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />The toes are anterior to the ankle : true or false?~true~false~neither~it\'s ~');
+quiz[r++] =('33~37~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />The median plane passes through the body at right-angles to ...~the sagittal and coronal planes~the horizontal and coronal planes~the horizontal and sagittal planes~it passes through the body at right-angles to ~');
+quiz[r++] =('56~29~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Which of the following terms refers to the inferior end of the vertebral column?~cranial~ventral~caudal~it can be referred to as ~');
+quiz[r++] =('20~23~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Two areas located on the same side of the body (left or right) are said to be ... ~ipsilateral~contralateral~mediolateral~they’re said to be ~');
+quiz[r++] =('8~42~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />The elbow is proximal to the wrist : true or false?~true~false~neither~it\'s ~');
+quiz[r++] =('13~67~<div style="text-align:center"><img alt="Anatomical terms of direction" src="pics/general/anatomy_directions.jpg"></div><div style="clear:left"></div><br />Two areas located on opposite sides of the body are said to be ... ~circumlateral~contralateral~ipsilateral~they’re said to be ~');
+
+// ratings
+var rating = new Array();
+rating[0] = ('Well, at least you can only get better!<br /><br /><a href="generalterminology2.html">Try again</a>!');
+rating[1] = ('Ouch!<br />But don\'t feel too disheartened; <a href="generalterminology2.html">go through the quiz again</a> and you\'re bound to do much better this time');
+rating[2] = ('That was a good try<br /><br /><a href="generalterminology2.html">Now go through the quiz again</a> and you\'ll do much better');
+rating[3] = ('That\'s a good score<br /><br />Now <a href="generalterminology2.html">try it again</a>, and you\'ll do even better');
+rating[4] = ('That\'s a great score<br /><br />Now <a href="generalterminology2.html">try it again</a>, and you\'ll get them all right');
+rating[5] = ('A perfect score!<br /><br />Can you do the same with <a href="generalterminology.html"> another quiz</a>?'); 

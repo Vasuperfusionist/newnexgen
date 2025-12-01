@@ -1,0 +1,38 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 11 Nov 2025 16:31:41 at https://www.free-anatomy-quiz.com/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.free-anatomy-quiz.com/index.html -O1 "D:\Vaasu quiz work\quizz" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:32:19	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/js/jquery.cookiebar.js (from https://www.free-anatomy-quiz.com/index.html)
+16:40:13	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/heartQs1.htm (from https://www.free-anatomy-quiz.com/heartQs1.html)
+16:41:24	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/heartQs1.htm (from https://www.free-anatomy-quiz.com/es/heartQs1.html)
+16:41:24	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/bones1.html (from https://www.free-anatomy-quiz.com/es/spineidq1.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/heart2Qs3.htm (from https://www.free-anatomy-quiz.com/heart2Qs3.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/observing.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/exploring.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/solarsystem.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/universe.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/solar_system_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/telescopes_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/space_explore_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/mars_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/sun_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/constellations_n_easy1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/iss_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/moon_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/space_earth_q1.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/solar_system_q2.html (from https://www.free-anatomy-quiz.com/cookies.html)
+16:42:56	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/generalbones1.html (from https://www.free-anatomy-quiz.com/es/generalcell2.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/heartQs2.htm (from https://www.free-anatomy-quiz.com/es/heartQs2.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/heartQs3.htm (from https://www.free-anatomy-quiz.com/es/heartQs3.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/heart2Qs2.htm (from https://www.free-anatomy-quiz.com/es/heart2Qs2.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/heart2Qs3.htm (from https://www.free-anatomy-quiz.com/es/heart2Qs3.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/fr/physiologyeasyQ2.html (from https://www.free-anatomy-quiz.com/fr/physiologyeasy2.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/es/axialappendicular.html (from https://www.free-anatomy-quiz.com/fr/axialappendicular.html)
+16:42:57	Error: 	"Not Found" (404) at link https://www.free-anatomy-quiz.com/fr/handandfootbones.html (from https://www.free-anatomy-quiz.com/es/handandfootbones.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 11 minutes 16 seconds : 1862 links scanned, 1834 files written (33110654 bytes overall) [24516289 bytes received at 36266 bytes/sec], 13427439 bytes transferred using HTTP compression in 1354 files, ratio 31%, 51.7 requests per connection
+(27 errors, 0 warnings, 0 messages)

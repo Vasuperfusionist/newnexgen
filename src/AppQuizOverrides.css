@@ -1,0 +1,8 @@
+.p-4.rounded-lg.border img {
+    width: 220px;
+    height: 205px;
+    display: block;
+    object-fit: contain;
+    text-align: center;
+    margin: auto;
+}

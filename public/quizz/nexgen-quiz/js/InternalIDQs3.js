@@ -1,0 +1,27 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('38~47~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">What is number 6 pointing to?</p></span>~the stomach~the spleen~the liver~it\'s ~');
+quiz[r++] =('11~73~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">What is number 8 pointing to?</p></span>~the liver~the large intestine~the small intestine~it\'s ~');
+quiz[r++] =('29~37~<div style="text-align: center"><img alt="image of the internal organs, deep" src="pics/internal/Internal_Organs_2.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">Number 17 is pointing to ...~the adrenal glands~the ureters~the kidneys~it\'s ~');
+quiz[r++] =('10~53~<div style="text-align: center"><img alt="image of the internal organs, deep" src="pics/internal/Internal_Organs_2.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">What is number 16 pointing to?</p></span>~the kidneys~the ureters~the adrenal glands~it\'s ~');
+quiz[r++] =('28~92~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">What is number 4 pointing to?</p></span>~the bronchioles~the pancreas~the bronchus~it\'s ~');
+quiz[r++] =('22~93~<div style="text-align: center"><img alt="image of the internal organs, deep" src="pics/internal/Internal_Organs_2.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">The heart is indicated by number ...~13~16~12~it\'s number ~');
+quiz[r++] =('22~93~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">The lungs are indicated by number ...~10~5~3~it\'s number ~');
+quiz[r++] =('49~69~<div style="text-align: center"><img alt="image of the internal organs, deep" src="pics/internal/Internal_Organs_2.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">The adrenal glands are indicated by number ...~16~14~15~it\'s number ~');
+quiz[r++] =('25~12~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">What is number 2 pointing to?</p></span>~the appendix~the bronchus~the bronchioles~it\'s ~');
+quiz[r++] =('20~67~<div style="text-align: center"><img alt="image of the internal organs, deep" src="pics/internal/Internal_Organs_2.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">Number 13 is pointing to ...~the spleen~the stomach~the liver~it\'s ~');
+quiz[r++] =('17~98~<div style="text-align: center"><img alt="image of the internal organs, deep" src="pics/internal/Internal_Organs_2.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">Number 15 is pointing to ...~the large intestine~the gall bladder~the pancreas~it\'s ~');
+quiz[r++] =('41~33~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">The bronchus is indicated by number ...~4~2~1~it\'s number ~');
+quiz[r++] =('34~77~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">Number 9 is pointing to ...~the small intestine~the lungs~the cecum~it\'s ~');
+quiz[r++] =('25~23~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">The small intestine is indicated by number ...~10~9~8~it\'s number ~');
+quiz[r++] =('8~47~<div style="text-align: center"><img alt="image of the internal organs, superficial" src="pics/internal/Internal_Organs_1.jpg" title="image of the internal organs, superficial"></div><div style="clear:left">The trachea is indicated by number ...~1~8~11~it\'s number ~');
+
+// ratings
+var rating = new Array();
+rating[0] = ('Well, at least you can only get better!<br /><br /><a href="InternalIDQs3.html">Try again</a>!');
+rating[1] = ('Ouch!<br />But don\'t feel too disheartened; <a href="InternalIDQs3.html">go through the quiz again</a> and you\'re bound to do much better this time');
+rating[2] = ('That was a good try<br /><br /><a href="InternalIDQs3.html">Now go through the quiz again</a> and you\'ll do much better');
+rating[3] = ('That\'s a good score<br /><br />Now <a href="InternalIDQs3.html">try it again</a>, and you\'ll do even better');
+rating[4] = ('That\'s a great score<br /><br />Now <a href="InternalIDQs3.html">try it again</a>, and you\'ll get them all right');
+rating[5] = ('A perfect score!<br /><br />Can you do the same with <a href="internalorgans.html">another quiz </a>?');  

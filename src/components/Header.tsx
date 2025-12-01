@@ -160,6 +160,14 @@ const Header = () => {
               Career
             </Link>
             <Link
+              to="/quiz"
+              className={`font-medium transition-colors hover:text-white ${
+                isActivePath("/quiz") ? "text-white" : "text-white/80"
+              }`}
+            >
+              Quiz
+            </Link>
+            <Link
               to="/contact"
               className={`font-medium transition-colors hover:text-white ${
                 isActivePath("/contact") ? "text-white" : "text-white/80"

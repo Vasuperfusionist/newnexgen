@@ -1,0 +1,28 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('14~94~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The arcuate artery is indicated by number ...~22~27~28~it\'s number ~');
+quiz[r++] =('56~29~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The __________ is indicated by number 27 :~the arcuate artery~the popliteal vein~the dorsal venous arch~it\'s ~');
+quiz[r++] =('21~63~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The __________ is indicated by number 19 :~the femoral vein~the great saphenous vein~the common iliac vein~it\'s ~');
+quiz[r++] =('16~13~<div style="text-align: center"><img alt="View of the circulatory system, upper body" src="pics/internal/Circulatory_System_upper.jpg"></div><div style="clear:left"></div><br />The basillic vein is indicated by number ...~7~14~6~it\'s number ~');
+quiz[r++] =('46~93~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />Number 25 is pointing to ...~the anterior tibial artery~the posterior tibial artery~the popliteal artery~it\'s ~');
+quiz[r++] =('22~13~<div style="text-align: center"><img alt="View of the circulatory system, upper body" src="pics/internal/Circulatory_System_upper.jpg"></div><div style="clear:left"></div><br />The radial artery is indicated by number ...~15~13~16~it\'s number ~');
+quiz[r++] =('30~92~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />Number 21 is pointing to ...~the common iliac vein~the popliteal vein~the femoral vein~it\'s ~');
+quiz[r++] =('24~62~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The anterior tibial artery is indicated by number ...~24~22~27~it\'s number ~');
+quiz[r++] =('26~34~<div style="text-align: center"><img alt="View of the circulatory system, upper body" src="pics/internal/Circulatory_System_upper.jpg"></div><div style="clear:left"></div><br />The __________ is indicated by number 15 :~the radial artery~the brachial artery~the ulnar artery~it\'s ~');
+quiz[r++] =('12~44~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />Number 17 is pointing to ...~the common iliac vein~the great saphenous vein~the femoral vein~it\'s ~');
+quiz[r++] =('28~62~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The common iliac artery is indicated by number ...~18~20~12~it\'s number ~');
+quiz[r++] =('33~17~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The femoral artery is indicated by number ...~22~20~18~it\'s number ~');
+quiz[r++] =('44~89~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The popliteal artery is indicated by number ...~20~24~22~it\'s number ~');
+quiz[r++] =('40~68~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The __________ is indicated by number 23 :~the popliteal vein~the femoral vein~the anterior tibial artery~it\'s ~');
+quiz[r++] =('9~77~<div style="text-align: center"><img alt="View of the circulatory system, lower body" src="pics/internal/Circulatory_System_lower.jpg"></div><div style="clear:left"></div><br />The anterior and posterior tibial veins are indicated by number ...~22~26~25~it\'s number ~');
+
+// ratings
+var rating = new Array();
+rating[0] = ('Well, at least you can only get better!<br /><br /><a href="circulatoryQs3.html">Try again</a>!');
+rating[1] = ('Ouch!<br />But don\'t feel too disheartened; <a href="circulatoryQs3.html">go through the quiz again</a> and you\'re bound to do much better this time');
+rating[2] = ('That was a good try<br /><br /><a href="circulatoryQs3.html">Now go through the quiz again</a> and you\'ll do much better<br /><br /><a href="circulatoryQs4.html">Or click here to try Quiz 4</a>');
+rating[3] = ('That\'s a good score<br /><br />Now <a href="circulatoryQs3.html">try it again</a>, and you\'ll do even better<br /><br /><a href="circulatoryQs4.html">Or click here to try Quiz 4</a>');
+rating[4] = ('That\'s a great score<br /><br />Now <a href="circulatoryQs3.html">try it again</a>, and you\'ll get them all right<br /><br /><a href="circulatoryQs4.html">Or click here to try Quiz 4</a>');
+rating[5] = ('A perfect score!<br /><br />Can you do the same with <a href="circulatoryQs4.html">Quiz 4</a>?');
+   

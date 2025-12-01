@@ -1,0 +1,27 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('33~57~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 10 apunta a ...~el plexo braquial~el nervio subcostal~los nervios intercostales~es ~');
+quiz[r++] =('27~68~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El nervio obturador es el número ...~11~12~13~es el número ~');
+quiz[r++] =('25~42~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>La médula espinal es el número ...~9~8~7~es el número ~');
+quiz[r++] =('26~78~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El nervio peroneo común es el número ...~20~14~16~es el número ~');
+quiz[r++] =('30~98~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>Los nervios intercostales son por número ...~9~10~1~es el número ~');
+quiz[r++] =('47~28~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El número 15 apunta a ...~las ramas musculares del nervio femoral~el nervio safeno~el nervio peroneo profundo~es ~');
+quiz[r++] =('48~44~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El nervio genitofemoral es el número ...~12~21~23~es el número ~');
+quiz[r++] =('32~38~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El nervio subcostal es el número ...~9~3~10~es el número ~');
+quiz[r++] =('31~43~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El nervio lliohipogástrico es el número ...~23~11~13~es el número ~');
+quiz[r++] =('17~18~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El número 12 apunta a ...~el nervio ciático~el nervio safeno~el nervio genitofemoral~es ~');
+quiz[r++] =('38~27~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 9 apunta a ...~el plexo braquial~el nervio subcostal~los nervios intercostales~es ~');
+quiz[r++] =('54~49~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El nervio peroneo profundo es el número ...~15~22~23~es el número ~');
+quiz[r++] =('40~33~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El número 11 apunta a ...~el nervio lliohipogástrico~el nervio obturador~el nervio safeno~es ~');
+quiz[r++] =('13~27~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El número 13 apunta a ...~el nervio safeno~el nervio obturador~el nervio lliohipogástrico~es ~');
+quiz[r++] =('20~18~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte inferior del cuerpo" src="pics/internal/Nervous_system_diagram_bot.jpg"></div><div style="clear:left"></div>El número 14 apunta a ...~el nervio peroneo común~el nervio peroneo superficial~el nervio pudendo~es ~');
+
+// ratings
+var rating = new Array();
+rating[0] = ('Bueno, la práctica hace la perfección!<br /><br /><a href="nervoussysQs2.html">¡Inténtalo de nuevo</a>!');
+rating[1] = ('¡Ay!<br />Pero no te sientas demasiado desanimado; <a href="nervoussysQs2.html">repita el cuestionario nuevamente</a> y seguramente lo hará mucho mejor esta vez');
+rating[2] = ('Ese fue un buen intento<br /><br /><a href="nervoussysQs2.html">Ahora repita el cuestionario nuevamente</a> y lo harás mucho mejor<br /><br /><a href="nervoussysQs3.html">O haga clic aquí para probar el cuestionario 3</a>');
+rating[3] = ('Eso es un buen puntaje<br /><br />Ahora <a href="nervoussysQs2.html">inténtalo de nuevo</a>, y lo harás aún mejor<br /><br /><a href="nervoussysQs3.html">O haga clic aquí para probar el cuestionario 3</a>');
+rating[4] = ('Ese es un gran puntaje<br /><br />Ahora <a href="nervoussysQs2.html">inténtalo de nuevo</a>, y obtendrás todos los correctos<br /><br /><a href="nervoussysQs3.html">O haga clic aquí para probar el cuestionario 3</a>');
+rating[5] = ('¡Un puntaje perfecto!<br /><br />¿Puede hacer lo mismo con el <a href="nervoussysQs3.html">cuestionario 3</a>?'); 

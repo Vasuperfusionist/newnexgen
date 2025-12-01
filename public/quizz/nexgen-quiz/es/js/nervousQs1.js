@@ -1,0 +1,27 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('49~14~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 1 apunta a ...~el nervio mediano~el plexo braquial~los nervios intercostales~es ~');
+quiz[r++] =('24~32~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El cerebro es el número ...~6~7~8~es el número ~');
+quiz[r++] =('17~97~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 7 apunta a ...~la médula espinal~el cerebelo~el cerebro~es ~');
+quiz[r++] =('13~47~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El nervio cubital es el número ...~3~5~4~es el número ~');
+quiz[r++] =('28~42~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 8 apunta a ...~la médula espinal~los nervios intercostales~el nervio radial~es  ~');
+quiz[r++] =('55~69~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El nervio musculocutáneo es el número ...~5~2~4~es el número ~');
+quiz[r++] =('26~67~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 3 apunta a ...~el plexo braquial~el nervio cubital~el nervio radial~es ~');
+quiz[r++] =('32~79~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El cerebelo es el número ...~6~8~7~es el número ~');
+quiz[r++] =('26~87~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El nervio mediano es el número ...~5~8~4~es el número ~');
+quiz[r++] =('45~78~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 5 apunta a ...~el nervio cubital~el nervio mediano~el nervio musculocutáneo~es ~');
+quiz[r++] =('30~33~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 2 apunta a ...~el nervio musculocutáneo~el nervio peroneo común~el nervio subcostal~es ~');
+quiz[r++] =('12~52~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El nervio radial es el número ...~3~5~1~es el número ~');
+quiz[r++] =('18~92~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 6 apunta a ...~el cerebelo~la médula espinal~el cerebro~es ~');
+quiz[r++] =('26~48~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El número 4 apunta a ...~el nervio pudendo~el nervio mediano~el nervio cubital~es ~');
+quiz[r++] =('47~78~<div style="text-align:center"><img alt="Vista del sistema nervioso, parte superior del cuerpo" src="pics/internal/Nervous_system_diagram_top.jpg"></div><div style="clear:left"></div>El plexo braquial es el número ...~9~4~1~es el número ~');
+
+// ratings
+var rating = new Array();
+rating[0] = ('Bueno, la práctica hace la perfección!<br /><br /><a href="nervoussysQs1.html">¡Inténtalo de nuevo</a>!');
+rating[1] = ('¡Ay!<br />Pero no te sientas demasiado desanimado; <a href="nervoussysQs1.html">repita el cuestionario nuevamente</a> y seguramente lo hará mucho mejor esta vez');
+rating[2] = ('Ese fue un buen intento<br /><br /><a href="nervoussysQs1.html">Ahora repita el cuestionario nuevamente</a> y lo harás mucho mejor<br /><br /><a href="nervoussysQs2.html">O haga clic aquí para probar el cuestionario 2</a>');
+rating[3] = ('Eso es un buen puntaje<br /><br />Ahora <a href="nervoussysQs1.html">inténtalo de nuevo</a>, y lo harás aún mejor<br /><br /><a href="nervoussysQs2.html">O haga clic aquí para probar el cuestionario 2</a>');
+rating[4] = ('Ese es un gran puntaje<br /><br />Ahora <a href="nervoussysQs1.html">inténtalo de nuevo</a>, y obtendrás todos los correctos<br /><br /><a href="nervoussysQs2.html">O haga clic aquí para probar el cuestionario 2</a>');
+rating[5] = ('¡Un puntaje perfecto!<br /><br />¿Puede hacer lo mismo con el <a href="nervoussysQs2.html">cuestionario 2</a>?');

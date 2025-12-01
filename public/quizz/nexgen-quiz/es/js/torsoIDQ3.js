@@ -1,0 +1,27 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('42~73~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 30 apunta a ...~los músculos romboides mayor y menor~la fascia toracolumbar~los músculos redondo mayor y menor~es ~');
+quiz[r++] =('36~22~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El músculo dorsal ancho es el número ...~22~19~28~es el número ~');
+quiz[r++] =('27~53~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 28 apunta a ...~los músculos redondo mayor y menor~el músculo dorsal ancho~los músculos romboides mayor y menor~es ~');
+quiz[r++] =('35~43~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>La cresta ilíaca es el número ...~24~26~28~es el número ~');
+quiz[r++] =('46~18~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 29 apunta a ...~la cresta ilíaca~el músculo infraespinoso~el músculo serrato menor posterior~es ~');
+quiz[r++] =('29~27~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 31 apunta a ...~el músculo elevador de la escápula~el músculo serrato menor posterior~el músculo trapecio~es ~');
+quiz[r++] =('10~17~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El músculo deltoides es el número ...~19~33~20~es el número ~');
+quiz[r++] =('22~32~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 33 apunta a ...~el músculo dorsal ancho~el músculo oblicuo externo~la fascia toracolumbar~es ~');
+quiz[r++] =('36~47~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El músculo trapecio es el número ...~19~22~33~es el número ~');
+quiz[r++] =('36~58~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El músculo infraespinoso es el número ...~19~29~21~es el número ~');
+quiz[r++] =('9~87~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 19 apunta a ...~el músculo dorsal ancho~el músculo trapecio~el músculo deltoides~es ~');
+quiz[r++] =('42~68~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El músculo serrato menor posterior es el número ...~28~26~31~es el número ~');
+quiz[r++] =('14~27~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>La fascia toracolumbar es el número ...~19~32~33~es el número ~');
+quiz[r++] =('22~68~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 20 apunta a ...~el músculo trapecio~el músculo bíceps braquial~el músculo deltoides~es ~');
+quiz[r++] =('10~23~<div style="text-align:center"><img alt="Los músculos del torso, vista posterior" src="pics/muscular/torso-muscles-posterior.jpg"></div><div style="clear:left"></div>El número 23 apunta a ...~el músculo oblicuo externo~el músculo supraespinoso~los músculos redondo mayor y menor~es ~');
+
+// rating
+var rating = new Array();
+rating[0] = ('Bueno, la práctica hace la perfección!<br /><br /><a href="torsoIDQ3.html">¡Inténtalo de nuevo</a>!');
+rating[1] = ('¡Ay!<br />Pero no te sientas demasiado desanimado; <a href="torsoIDQ3.html">repita el cuestionario nuevamente</a> y seguramente lo hará mucho mejor esta vez');
+rating[2] = ('Ese fue un buen intento<br /><br /><a href="torsoIDQ3.html">Ahora repita el cuestionario nuevamente</a> y lo harás mucho mejor<br /><br /><a href="torsoIDQ4.html">O haga clic aquí para probar el cuestionario 4</a>');
+rating[3] = ('Eso es un buen puntaje<br /><br />Ahora <a href="torsoIDQ3.html">inténtalo de nuevo</a>, y lo harás aún mejor<br /><br /><a href="torsoIDQ4.html">O haga clic aquí para probar el cuestionario 4</a>');
+rating[4] = ('Ese es un gran puntaje<br /><br />Ahora <a href="torsoIDQ3.html">inténtalo de nuevo</a>, y obtendrás todos los correctos<br /><br /><a href="torsoIDQ4.html">O haga clic aquí para probar el cuestionario 4</a>');
+rating[5] = ('¡Un puntaje perfecto!<br /><br />¿Puede hacer lo mismo con el <a href="torsoIDQ4.html">cuestionario 4</a>?');

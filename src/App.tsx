@@ -7,8 +7,6 @@ import PageTransition from "@/components/PageTransition";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Career from "./pages/Career";
-
-
 import Contact from "./pages/Contact";
 import Courses from "./pages/Courses";
 import CourseDetail from "./pages/CourseDetail";
@@ -16,6 +14,7 @@ import Enrollment from "./pages/Enrollment";
 import ReferFriend from "./pages/ReferFriend";
 import Registration from "./pages/Registration";
 import ImageProcessor from "./pages/ImageProcessor";
+import QuizPage from "./pages/quiz";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -55,6 +54,11 @@ const App = () => (
           <Route path="/courses/:courseId" element={
             <PageTransition>
               <CourseDetail />
+            </PageTransition>
+          } />
+          <Route path="/quiz" element={
+            <PageTransition>
+              <QuizPage />
             </PageTransition>
           } />
           <Route path="/enrollment" element={

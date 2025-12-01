@@ -13,6 +13,24 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 
+// function QuizSection() {
+//   return (
+//     <section className="my-12 p-6 bg-gray-100 rounded-lg shadow">
+//       <div className="flex items-center justify-between">
+//         <div>
+//           <h2 className="text-2xl font-bold mb-2">Practice Your Knowledge</h2>
+//           <p className="text-gray-600">Test yourself with our comprehensive quiz on Anatomy and Physiology</p>
+//         </div>
+//         <Link to="/quiz">
+//           <Button className="bg-primary hover:bg-primary-dark text-white px-6 py-3 text-lg transform hover:scale-105 transition-all duration-300">
+//             Start Quiz <ChevronRight className="ml-2 h-5 w-5" />
+//           </Button>
+//         </Link>
+//       </div>
+//     </section>
+//   );
+// }
+
 const Index = () => {
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
   const coursesRef = useRef<HTMLElement>(null);
@@ -613,6 +631,8 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Quiz Section */}
+      {/* <QuizSection /> */}
 
       {/* Testimonials Preview */}
       <section className="py-16 bg-gray-50">

@@ -1,0 +1,27 @@
+// Questions
+var quiz = new Array(); 
+var r = 0;
+quiz[r++] =('18~57~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto anterior" src="pics/muscular/arm-muscles-anterior.jpg"></div><div style="clear:left"></div>El número 6 indica ...~el músculo extensor común de los dedos~el músculo ancóneo~el músculo pronador redondo~es ~');
+quiz[r++] =('45~63~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo extensor propio del meñique es el número ...~13~11~10~es el número ~');
+quiz[r++] =('13~87~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto anterior" src="pics/muscular/arm-muscles-anterior.jpg"></div><div style="clear:left"></div>El número 7 indica ...~el músculo flexor común de los dedos de la mano superficialis~el músculo flexor radial del carpo~el músculo flexor cubital del carpo~es ~');
+quiz[r++] =('36~14~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto anterior" src="pics/muscular/arm-muscles-anterior.jpg"></div><div style="clear:left"></div>El número 8 indica ...~el músculo palmar largo~el músculo extensor común de los dedos~el músculo flexor largo del pulgar~es ~');
+quiz[r++] =('27~88~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo extensor ulnar del carpo es el número ...~11~19~12~es el número ~');
+quiz[r++] =('17~67~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo flexor cubital del carpo es el número ...~15~11~12~es el número ~');
+quiz[r++] =('56~84~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo ancóneo es el número ...~16~17~10~es el número ~');
+quiz[r++] =('13~82~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo abductor largo del pulgar es el número ...~18~19~11~es el número ~');
+quiz[r++] =('25~23~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto anterior" src="pics/muscular/arm-muscles-anterior.jpg"></div><div style="clear:left"></div>El número 9 indica ...~el músculo flexor cubital del carpo~el músculo extensor común de los dedos~el músculo extensor ulnar del carpo~es ~');
+quiz[r++] =('14~24~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El número 18 indica ...~el músculo flexor largo del pulgar~el músculo extensor común de los dedos~el músculo extensor radial corto~es ~');
+quiz[r++] =('10~38~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto anterior" src="pics/muscular/arm-muscles-anterior.jpg"></div><div style="clear:left"></div>El músculo braquial es el número ...~2~1~4~es el número ~');
+quiz[r++] =('46~33~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El número 16 indica ...~el músculo tríceps braquial~el músculo braquiorradial~el músculo ancóneo~es ~');
+quiz[r++] =('30~48~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto anterior" src="pics/muscular/arm-muscles-anterior.jpg"></div><div style="clear:left"></div>El número 3 indica ...~el músculo braquiorradial ~El músculo bíceps braquial~el músculo ancóneo~es ~');
+quiz[r++] =('18~27~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo braquiorradial es el número ...~15~10~16~es el número ~');
+quiz[r++] =('41~93~<div style="text-align:center"><img alt="Los músculos de la extremidad superior, aspecto posterior" src="pics/muscular/arm-posterior-muscles.jpg"></div><div style="clear:left"></div>El músculo tríceps braquial es el número ...~16~15~19~es el número ~');
+
+// rating
+var rating = new Array();
+rating[0] = ('Bueno, la práctica hace la perfección!<br /><br /><a href="upperlimbIDQ3.html">¡Inténtalo de nuevo</a>!');
+rating[1] = ('¡Ay!<br />Pero no te sientas demasiado desanimado; <a href="upperlimbIDQ3.html">repita el cuestionario nuevamente</a> y seguramente lo hará mucho mejor esta vez');
+rating[2] = ('Ese fue un buen intento<br /><br /><a href="upperlimbIDQ3.html">Ahora repita el cuestionario nuevamente</a> y lo harás mucho mejor');
+rating[3] = ('Eso es un buen puntaje<br /><br />Ahora <a href="upperlimbIDQ3.html">inténtalo de nuevo</a>, y lo harás aún mejor');
+rating[4] = ('Ese es un gran puntaje<br /><br />Ahora <a href="upperlimbIDQ3.html">inténtalo de nuevo</a>, y obtendrás todos los correctos');
+rating[5] = ('¡Un puntaje perfecto!<br /><br />¿Puede hacer lo mismo con <a href="muscularsystem.html">otra prueba</a>?');
